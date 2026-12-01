@@ -803,13 +803,28 @@ void MainWindow::stopSerialThread(QThread *thread, SerialWorker *worker)
 
 void MainWindow::on_pushGPIO_1_clicked()
 {
-    mq.pubMess("AlcoFrmDevice/WiegandBase/In/Commands/sGPIO", "gpio_id=1, duration=" + ui->gpio_1_duration->text());
-}
+    if (m_isConnected) {
+        QJsonObject jsonObj;
+        jsonObj["gpio_id"] = 1;
+        jsonObj["duration"] = ui->gpio_1_duration->text().toInt();
 
+        QJsonDocument doc(jsonObj);
+        const QString result = doc.toJson(QJsonDocument::Compact);
+        mq.pubMess("AlcoFrmDevice/WiegandBase/In/Commands/sGPIO", result);
+    }
+}
 
 void MainWindow::on_pushGPIO_2_clicked()
 {
-    mq.pubMess("AlcoFrmDevice/WiegandBase/In/Commands/sGPIO", "gpio_id=2, duration=" + ui->gpio_2_duration->text());
+    if (m_isConnected) {
+        QJsonObject jsonObj;
+        jsonObj["gpio_id"] = 2;
+        jsonObj["duration"] = ui->gpio_1_duration->text().toInt();
+
+        QJsonDocument doc(jsonObj);
+        const QString result = doc.toJson(QJsonDocument::Compact);
+        mq.pubMess("AlcoFrmDevice/WiegandBase/In/Commands/sGPIO", result);
+    }
 }
 
 QString MainWindow::paramNameToWidgetName(const QString &paramName) const

@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>1609</width>
-    <height>972</height>
+    <height>939</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -69,22 +69,32 @@
       <x>10</x>
       <y>400</y>
       <width>571</width>
-      <height>141</height>
+      <height>111</height>
      </rect>
     </property>
     <property name="title">
      <string>Реле</string>
     </property>
     <layout class="QGridLayout" name="gridLayout_2">
-     <item row="2" column="3">
-      <widget class="QLineEdit" name="sRelay_2_duration">
+     <item row="1" column="5">
+      <widget class="QPushButton" name="pushRelay_1">
        <property name="text">
-        <string/>
+        <string>Включить</string>
        </property>
       </widget>
      </item>
-     <item row="2" column="2">
-      <widget class="QComboBox" name="sRelay_2_event">
+     <item row="0" column="3">
+      <widget class="QLabel" name="label_20">
+       <property name="text">
+        <string>Длительность</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="2">
+      <widget class="QComboBox" name="sRelay_1_event">
        <item>
         <property name="text">
          <string>less</string>
@@ -102,10 +112,17 @@
        </item>
       </widget>
      </item>
-     <item row="2" column="5">
-      <widget class="QPushButton" name="pushRelay_2">
+     <item row="1" column="4">
+      <widget class="QCheckBox" name="sRelay_1">
        <property name="text">
-        <string>Включить</string>
+        <string>Инверсия</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="3">
+      <widget class="QLineEdit" name="sRelay_1_duration">
+       <property name="text">
+        <string/>
        </property>
       </widget>
      </item>
@@ -133,28 +150,44 @@
        </item>
       </widget>
      </item>
-     <item row="0" column="1">
-      <widget class="QLabel" name="label_18">
+     <item row="2" column="5">
+      <widget class="QPushButton" name="pushRelay_2">
        <property name="text">
-        <string>Канал</string>
-       </property>
-       <property name="alignment">
-        <set>Qt::AlignCenter</set>
+        <string>Включить</string>
        </property>
       </widget>
      </item>
-     <item row="1" column="3">
-      <widget class="QLineEdit" name="sRelay_1_duration">
+     <item row="2" column="0">
+      <widget class="QLabel" name="label_17">
+       <property name="text">
+        <string>Реле #2:</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="3">
+      <widget class="QLineEdit" name="sRelay_2_duration">
        <property name="text">
         <string/>
        </property>
       </widget>
      </item>
-     <item row="1" column="0">
-      <widget class="QLabel" name="label_8">
-       <property name="text">
-        <string>Реле #1:</string>
-       </property>
+     <item row="2" column="2">
+      <widget class="QComboBox" name="sRelay_2_event">
+       <item>
+        <property name="text">
+         <string>less</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>more</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>both</string>
+        </property>
+       </item>
       </widget>
      </item>
      <item row="0" column="2">
@@ -191,53 +224,10 @@
        </item>
       </widget>
      </item>
-     <item row="2" column="0">
-      <widget class="QLabel" name="label_17">
+     <item row="1" column="0">
+      <widget class="QLabel" name="label_8">
        <property name="text">
-        <string>Реле #2:</string>
-       </property>
-      </widget>
-     </item>
-     <item row="0" column="3">
-      <widget class="QLabel" name="label_20">
-       <property name="text">
-        <string>Длительность</string>
-       </property>
-       <property name="alignment">
-        <set>Qt::AlignCenter</set>
-       </property>
-      </widget>
-     </item>
-     <item row="1" column="5">
-      <widget class="QPushButton" name="pushRelay_1">
-       <property name="text">
-        <string>Включить</string>
-       </property>
-      </widget>
-     </item>
-     <item row="1" column="2">
-      <widget class="QComboBox" name="sRelay_1_event">
-       <item>
-        <property name="text">
-         <string>less</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>more</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>both</string>
-        </property>
-       </item>
-      </widget>
-     </item>
-     <item row="1" column="4">
-      <widget class="QCheckBox" name="sRelay_1">
-       <property name="text">
-        <string>Инверсия</string>
+        <string>Реле #1:</string>
        </property>
       </widget>
      </item>
@@ -248,13 +238,13 @@
        </property>
       </widget>
      </item>
-     <item row="3" column="2" colspan="4">
-      <widget class="QLineEdit" name="sRelayRules"/>
-     </item>
-     <item row="3" column="0" colspan="2">
-      <widget class="QLabel" name="RelayRules">
+     <item row="0" column="1">
+      <widget class="QLabel" name="label_18">
        <property name="text">
-        <string>Relay Rules:</string>
+        <string>Канал</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
        </property>
       </widget>
      </item>
@@ -264,7 +254,7 @@
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>670</y>
+      <y>620</y>
       <width>571</width>
       <height>64</height>
      </rect>
@@ -709,7 +699,7 @@
     <property name="geometry">
      <rect>
       <x>590</x>
-      <y>670</y>
+      <y>620</y>
       <width>571</width>
       <height>64</height>
      </rect>
@@ -799,7 +789,7 @@
       <x>590</x>
       <y>10</y>
       <width>571</width>
-      <height>611</height>
+      <height>601</height>
      </rect>
     </property>
     <property name="title">
@@ -824,7 +814,7 @@
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>740</y>
+      <y>690</y>
       <width>1151</width>
       <height>191</height>
      </rect>
@@ -842,7 +832,7 @@
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>570</y>
+      <y>520</y>
       <width>571</width>
       <height>93</height>
      </rect>
@@ -957,7 +947,7 @@
       <x>1170</x>
       <y>10</y>
       <width>431</width>
-      <height>881</height>
+      <height>871</height>
      </rect>
     </property>
     <property name="title">
@@ -969,7 +959,7 @@
        <x>10</x>
        <y>30</y>
        <width>411</width>
-       <height>841</height>
+       <height>831</height>
       </rect>
      </property>
     </widget>
