@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>1609</width>
-    <height>939</height>
+    <height>990</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -254,7 +254,7 @@
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>620</y>
+      <y>650</y>
       <width>571</width>
       <height>64</height>
      </rect>
@@ -699,7 +699,7 @@
     <property name="geometry">
      <rect>
       <x>590</x>
-      <y>620</y>
+      <y>650</y>
       <width>571</width>
       <height>64</height>
      </rect>
@@ -814,7 +814,7 @@
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>690</y>
+      <y>720</y>
       <width>1151</width>
       <height>191</height>
      </rect>
@@ -834,48 +834,13 @@
       <x>10</x>
       <y>520</y>
       <width>571</width>
-      <height>93</height>
+      <height>121</height>
      </rect>
     </property>
     <property name="title">
      <string>GPIO</string>
     </property>
     <layout class="QGridLayout" name="gridLayout_9">
-     <item row="1" column="0">
-      <widget class="QLabel" name="label_16">
-       <property name="text">
-        <string>GPIO_2</string>
-       </property>
-      </widget>
-     </item>
-     <item row="0" column="3">
-      <widget class="QLineEdit" name="gpio_1_duration">
-       <property name="text">
-        <string>1000</string>
-       </property>
-      </widget>
-     </item>
-     <item row="0" column="2">
-      <widget class="QComboBox" name="sGpio_1_mode">
-       <item>
-        <property name="text">
-         <string>impulse</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>potential</string>
-        </property>
-       </item>
-      </widget>
-     </item>
-     <item row="0" column="0">
-      <widget class="QLabel" name="label_15">
-       <property name="text">
-        <string>GPIO_1</string>
-       </property>
-      </widget>
-     </item>
      <item row="1" column="2">
       <widget class="QComboBox" name="sGpio_2_mode">
        <item>
@@ -888,27 +853,6 @@
          <string>potential</string>
         </property>
        </item>
-      </widget>
-     </item>
-     <item row="0" column="4">
-      <widget class="QPushButton" name="pushGPIO_1">
-       <property name="text">
-        <string>Включить</string>
-       </property>
-      </widget>
-     </item>
-     <item row="1" column="3">
-      <widget class="QLineEdit" name="gpio_2_duration">
-       <property name="text">
-        <string>1000</string>
-       </property>
-      </widget>
-     </item>
-     <item row="1" column="4">
-      <widget class="QPushButton" name="pushGPIO_2">
-       <property name="text">
-        <string>Включить</string>
-       </property>
       </widget>
      </item>
      <item row="0" column="1">
@@ -937,6 +881,83 @@
          <string>false</string>
         </property>
        </item>
+      </widget>
+     </item>
+     <item row="0" column="2">
+      <widget class="QComboBox" name="sGpio_1_mode">
+       <item>
+        <property name="text">
+         <string>impulse</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>potential</string>
+        </property>
+       </item>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="label_16">
+       <property name="text">
+        <string>GPIO_2</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="4">
+      <widget class="QPushButton" name="pushGPIO_2">
+       <property name="text">
+        <string>Включить</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="3">
+      <widget class="QLineEdit" name="gpio_2_duration">
+       <property name="text">
+        <string>1000</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="4">
+      <widget class="QPushButton" name="pushGPIO_1">
+       <property name="text">
+        <string>Включить</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="3">
+      <widget class="QLineEdit" name="gpio_1_duration">
+       <property name="text">
+        <string>1000</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="0">
+      <widget class="QLabel" name="label_15">
+       <property name="text">
+        <string>GPIO_1</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="2">
+      <widget class="QComboBox" name="sGpioBinding">
+       <item>
+        <property name="text">
+         <string>single</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>direct</string>
+        </property>
+       </item>
+      </widget>
+     </item>
+     <item row="2" column="0" colspan="2">
+      <widget class="QLabel" name="label_23">
+       <property name="text">
+        <string>Привязка каналов:</string>
+       </property>
       </widget>
      </item>
     </layout>
