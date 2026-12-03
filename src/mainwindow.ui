@@ -7,11 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>1609</width>
-<<<<<<< HEAD
     <height>990</height>
-=======
-    <height>972</height>
->>>>>>> tmp_branch
    </rect>
   </property>
   <property name="windowTitle">
@@ -73,18 +69,13 @@
       <x>10</x>
       <y>400</y>
       <width>571</width>
-<<<<<<< HEAD
       <height>111</height>
-=======
-      <height>141</height>
->>>>>>> tmp_branch
      </rect>
     </property>
     <property name="title">
      <string>Реле</string>
     </property>
     <layout class="QGridLayout" name="gridLayout_2">
-<<<<<<< HEAD
      <item row="1" column="5">
       <widget class="QPushButton" name="pushRelay_1">
        <property name="text">
@@ -104,17 +95,6 @@
      </item>
      <item row="1" column="2">
       <widget class="QComboBox" name="sRelay_1_event">
-=======
-     <item row="2" column="3">
-      <widget class="QLineEdit" name="sRelay_2_duration">
-       <property name="text">
-        <string/>
-       </property>
-      </widget>
-     </item>
-     <item row="2" column="2">
-      <widget class="QComboBox" name="sRelay_2_event">
->>>>>>> tmp_branch
        <item>
         <property name="text">
          <string>less</string>
@@ -132,7 +112,6 @@
        </item>
       </widget>
      </item>
-<<<<<<< HEAD
      <item row="1" column="4">
       <widget class="QCheckBox" name="sRelay_1">
        <property name="text">
@@ -144,12 +123,6 @@
       <widget class="QLineEdit" name="sRelay_1_duration">
        <property name="text">
         <string/>
-=======
-     <item row="2" column="5">
-      <widget class="QPushButton" name="pushRelay_2">
-       <property name="text">
-        <string>Включить</string>
->>>>>>> tmp_branch
        </property>
       </widget>
      </item>
@@ -177,7 +150,6 @@
        </item>
       </widget>
      </item>
-<<<<<<< HEAD
      <item row="2" column="5">
       <widget class="QPushButton" name="pushRelay_2">
        <property name="text">
@@ -216,23 +188,6 @@
          <string>both</string>
         </property>
        </item>
-=======
-     <item row="0" column="1">
-      <widget class="QLabel" name="label_18">
-       <property name="text">
-        <string>Канал</string>
-       </property>
-       <property name="alignment">
-        <set>Qt::AlignCenter</set>
-       </property>
-      </widget>
-     </item>
-     <item row="1" column="3">
-      <widget class="QLineEdit" name="sRelay_1_duration">
-       <property name="text">
-        <string/>
-       </property>
->>>>>>> tmp_branch
       </widget>
      </item>
      <item row="0" column="2">
@@ -245,19 +200,6 @@
        </property>
       </widget>
      </item>
-<<<<<<< HEAD
-=======
-     <item row="0" column="2">
-      <widget class="QLabel" name="label_19">
-       <property name="text">
-        <string>Событие</string>
-       </property>
-       <property name="alignment">
-        <set>Qt::AlignCenter</set>
-       </property>
-      </widget>
-     </item>
->>>>>>> tmp_branch
      <item row="2" column="1">
       <widget class="QComboBox" name="sRelay_2_channel">
        <item>
@@ -289,85 +231,30 @@
        </property>
       </widget>
      </item>
-<<<<<<< HEAD
      <item row="2" column="4">
       <widget class="QCheckBox" name="sRelay_2">
-=======
-     <item row="0" column="3">
-      <widget class="QLabel" name="label_20">
        <property name="text">
-        <string>Длительность</string>
+        <string>Инверсия</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QLabel" name="label_18">
+       <property name="text">
+        <string>Канал</string>
        </property>
        <property name="alignment">
         <set>Qt::AlignCenter</set>
        </property>
       </widget>
      </item>
-     <item row="1" column="5">
-      <widget class="QPushButton" name="pushRelay_1">
->>>>>>> tmp_branch
-       <property name="text">
-        <string>Инверсия</string>
-       </property>
-      </widget>
-     </item>
-     <item row="1" column="2">
-      <widget class="QComboBox" name="sRelay_1_event">
-       <item>
-        <property name="text">
-         <string>less</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>more</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>both</string>
-        </property>
-       </item>
-      </widget>
-     </item>
-     <item row="1" column="4">
-      <widget class="QCheckBox" name="sRelay_1">
-       <property name="text">
-        <string>Инверсия</string>
-       </property>
-      </widget>
-     </item>
-<<<<<<< HEAD
-=======
-     <item row="2" column="4">
-      <widget class="QCheckBox" name="sRelay_2">
-       <property name="text">
-        <string>Инверсия</string>
-       </property>
-      </widget>
-     </item>
-     <item row="3" column="2" colspan="4">
-      <widget class="QLineEdit" name="sRelayRules"/>
-     </item>
-     <item row="3" column="0" colspan="2">
-      <widget class="QLabel" name="RelayRules">
-       <property name="text">
-        <string>Relay Rules:</string>
-       </property>
-      </widget>
-     </item>
->>>>>>> tmp_branch
     </layout>
    </widget>
    <widget class="QGroupBox" name="groupBox_5">
     <property name="geometry">
      <rect>
       <x>10</x>
-<<<<<<< HEAD
       <y>650</y>
-=======
-      <y>670</y>
->>>>>>> tmp_branch
       <width>571</width>
       <height>64</height>
      </rect>
@@ -704,109 +591,10 @@
         </item>
         <item row="7" column="0">
          <widget class="QLabel" name="label_22">
-<<<<<<< HEAD
-          <property name="text">
-           <string>sBlockWiegandChannel:</string>
-=======
           <property name="text">
            <string>sBlockWiegandChannel:</string>
           </property>
          </widget>
-        </item>
-       </layout>
-      </widget>
-     </item>
-     <item row="0" column="1">
-      <widget class="QGroupBox" name="card_group">
-       <property name="sizePolicy">
-        <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
-         <horstretch>0</horstretch>
-         <verstretch>0</verstretch>
-        </sizepolicy>
-       </property>
-       <property name="maximumSize">
-        <size>
-         <width>260</width>
-         <height>16777215</height>
-        </size>
-       </property>
-       <property name="title">
-        <string>Сервисные карты</string>
-       </property>
-       <layout class="QGridLayout" name="gridLayout_3">
-        <item row="1" column="0">
-         <widget class="QLabel" name="label_10">
-          <property name="text">
-           <string>Выше порога:</string>
-          </property>
-         </widget>
-        </item>
-        <item row="2" column="0">
-         <widget class="QLabel" name="label_11">
-          <property name="text">
-           <string>Некорректный:</string>
-          </property>
-         </widget>
-        </item>
-        <item row="1" column="1">
-         <widget class="QLineEdit" name="sWgMoreCardId"/>
-        </item>
-        <item row="0" column="0">
-         <widget class="QLabel" name="label_9">
-          <property name="text">
-           <string>Ниже порога:</string>
-          </property>
-         </widget>
-        </item>
-        <item row="4" column="1">
-         <widget class="QLineEdit" name="sWgSkipAlcoTest"/>
-        </item>
-        <item row="3" column="1">
-         <widget class="QLineEdit" name="sWgTimeout97"/>
-        </item>
-        <item row="0" column="1">
-         <widget class="QLineEdit" name="sWgLessCardId"/>
-        </item>
-        <item row="5" column="1">
-         <widget class="QLineEdit" name="sWgServiceError"/>
-        </item>
-        <item row="4" column="0">
-         <widget class="QLabel" name="label_13">
-          <property name="text">
-           <string>Без тестирования:</string>
-          </property>
-         </widget>
-        </item>
-        <item row="6" column="1">
-         <spacer name="verticalSpacer">
-          <property name="orientation">
-           <enum>Qt::Vertical</enum>
-          </property>
-          <property name="sizeHint" stdset="0">
-           <size>
-            <width>20</width>
-            <height>40</height>
-           </size>
-          </property>
-         </spacer>
-        </item>
-        <item row="5" column="0">
-         <widget class="QLabel" name="label_14">
-          <property name="text">
-           <string>Сервисная ошибка:</string>
-          </property>
-         </widget>
-        </item>
-        <item row="3" column="0">
-         <widget class="QLabel" name="label_12">
-          <property name="text">
-           <string>Таймаут:</string>
->>>>>>> tmp_branch
-          </property>
-         </widget>
-        </item>
-        <item row="2" column="1">
-         <widget class="QLineEdit" name="sWgIncorrectCardId"/>
         </item>
        </layout>
       </widget>
@@ -911,11 +699,7 @@
     <property name="geometry">
      <rect>
       <x>590</x>
-<<<<<<< HEAD
       <y>650</y>
-=======
-      <y>670</y>
->>>>>>> tmp_branch
       <width>571</width>
       <height>64</height>
      </rect>
@@ -1005,11 +789,7 @@
       <x>590</x>
       <y>10</y>
       <width>571</width>
-<<<<<<< HEAD
       <height>601</height>
-=======
-      <height>611</height>
->>>>>>> tmp_branch
      </rect>
     </property>
     <property name="title">
@@ -1034,11 +814,7 @@
     <property name="geometry">
      <rect>
       <x>10</x>
-<<<<<<< HEAD
       <y>720</y>
-=======
-      <y>740</y>
->>>>>>> tmp_branch
       <width>1151</width>
       <height>191</height>
      </rect>
@@ -1056,11 +832,7 @@
     <property name="geometry">
      <rect>
       <x>10</x>
-<<<<<<< HEAD
       <y>520</y>
-=======
-      <y>570</y>
->>>>>>> tmp_branch
       <width>571</width>
       <height>121</height>
      </rect>
@@ -1069,7 +841,6 @@
      <string>GPIO</string>
     </property>
     <layout class="QGridLayout" name="gridLayout_9">
-<<<<<<< HEAD
      <item row="1" column="2">
       <widget class="QComboBox" name="sGpio_2_mode">
        <item>
@@ -1126,8 +897,6 @@
        </item>
       </widget>
      </item>
-=======
->>>>>>> tmp_branch
      <item row="1" column="0">
       <widget class="QLabel" name="label_16">
        <property name="text">
@@ -1135,61 +904,20 @@
        </property>
       </widget>
      </item>
-<<<<<<< HEAD
      <item row="1" column="4">
       <widget class="QPushButton" name="pushGPIO_2">
-=======
-     <item row="0" column="3">
-      <widget class="QLineEdit" name="gpio_1_duration">
->>>>>>> tmp_branch
        <property name="text">
         <string>Включить</string>
        </property>
       </widget>
      </item>
-<<<<<<< HEAD
      <item row="1" column="3">
       <widget class="QLineEdit" name="gpio_2_duration">
-=======
-     <item row="0" column="2">
-      <widget class="QComboBox" name="sGpio_1_mode">
-       <item>
-        <property name="text">
-         <string>impulse</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>potential</string>
-        </property>
-       </item>
-      </widget>
-     </item>
-     <item row="0" column="0">
-      <widget class="QLabel" name="label_15">
->>>>>>> tmp_branch
        <property name="text">
         <string>1000</string>
        </property>
       </widget>
      </item>
-<<<<<<< HEAD
-=======
-     <item row="1" column="2">
-      <widget class="QComboBox" name="sGpio_2_mode">
-       <item>
-        <property name="text">
-         <string>impulse</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>potential</string>
-        </property>
-       </item>
-      </widget>
-     </item>
->>>>>>> tmp_branch
      <item row="0" column="4">
       <widget class="QPushButton" name="pushGPIO_1">
        <property name="text">
@@ -1197,76 +925,39 @@
        </property>
       </widget>
      </item>
-<<<<<<< HEAD
      <item row="0" column="3">
       <widget class="QLineEdit" name="gpio_1_duration">
-=======
-     <item row="1" column="3">
-      <widget class="QLineEdit" name="gpio_2_duration">
->>>>>>> tmp_branch
        <property name="text">
         <string>1000</string>
        </property>
       </widget>
      </item>
-<<<<<<< HEAD
      <item row="0" column="0">
       <widget class="QLabel" name="label_15">
-=======
-     <item row="1" column="4">
-      <widget class="QPushButton" name="pushGPIO_2">
->>>>>>> tmp_branch
        <property name="text">
         <string>GPIO_1</string>
        </property>
       </widget>
      </item>
-<<<<<<< HEAD
      <item row="2" column="2">
       <widget class="QComboBox" name="sGpioBinding">
        <item>
         <property name="text">
          <string>single</string>
-=======
-     <item row="0" column="1">
-      <widget class="QComboBox" name="sGpio_1_enabled">
-       <item>
-        <property name="text">
-         <string>true</string>
->>>>>>> tmp_branch
         </property>
        </item>
        <item>
         <property name="text">
-<<<<<<< HEAD
          <string>direct</string>
-=======
-         <string>false</string>
->>>>>>> tmp_branch
         </property>
        </item>
       </widget>
      </item>
-<<<<<<< HEAD
      <item row="2" column="0" colspan="2">
       <widget class="QLabel" name="label_23">
        <property name="text">
         <string>Привязка каналов:</string>
        </property>
-=======
-     <item row="1" column="1">
-      <widget class="QComboBox" name="sGpio_2_enabled">
-       <item>
-        <property name="text">
-         <string>true</string>
-        </property>
-       </item>
-       <item>
-        <property name="text">
-         <string>false</string>
-        </property>
-       </item>
->>>>>>> tmp_branch
       </widget>
      </item>
     </layout>
@@ -1277,11 +968,7 @@
       <x>1170</x>
       <y>10</y>
       <width>431</width>
-<<<<<<< HEAD
       <height>871</height>
-=======
-      <height>881</height>
->>>>>>> tmp_branch
      </rect>
     </property>
     <property name="title">
@@ -1293,11 +980,7 @@
        <x>10</x>
        <y>30</y>
        <width>411</width>
-<<<<<<< HEAD
        <height>831</height>
-=======
-       <height>841</height>
->>>>>>> tmp_branch
       </rect>
      </property>
     </widget>
